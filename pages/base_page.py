@@ -15,7 +15,9 @@ class BasePage:
         self.find_element(by, locator).click()
 
     def send_keys_to_element(self, by, locator, text):
-        self.find_element(by, locator).send_keys(text)
+        element = self.find_element(by, locator)
+        element.clear()
+        element.send_keys(text)
 
     def get_element_text(self, by, locator):
         return self.find_element(by, locator).text

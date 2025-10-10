@@ -23,3 +23,19 @@ class LoginPage(BasePage):
 
     def get_username_error_text(self):
         return self.get_element_text(AppiumBy.ANDROID_UIAUTOMATOR, self.username_error)
+    
+    def insert_first_username(self):
+        self.send_keys_to_element(AppiumBy.ANDROID_UIAUTOMATOR, self.username_text_field, self.get_first_username())
+
+    def get_first_username(self):
+        return self.get_element_text(AppiumBy.ANDROID_UIAUTOMATOR, self.first_username_element)
+    
+    def get_password_error_text(self):
+        return self.get_element_text(AppiumBy.ANDROID_UIAUTOMATOR, self.password_error)
+
+    def insert_first_password(self):
+        self.send_keys_to_element(AppiumBy.ANDROID_UIAUTOMATOR, self.password_text_field, self.get_first_password())
+
+    def get_first_password(self):
+        return self.get_element_text(AppiumBy.ANDROID_UIAUTOMATOR, self.first_password_element)
+
