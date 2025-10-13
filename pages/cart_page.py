@@ -45,4 +45,3 @@ class CartPage(BasePage):
     
     def click_proceed_to_checkout(self):
         self.click_element(AppiumBy.ANDROID_UIAUTOMATOR, self.proceed_to_checkout_button)
-        time.sleep(1)

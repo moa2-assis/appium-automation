@@ -57,6 +57,24 @@ def driver():
 
 LOG_FILE = Path("test_durations.log")
 
+@pytest.fixture(scope="session")
+def load_capabilities():
+    """Lê o JSON de dados de teste a partir de /root/data/appium_test_day3.json"""
+    json_path = Path(__file__).resolve().parent / "data" / "appium_test_day3.json"
+    with open(json_path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def test_android_capabilities(load_capabilities):
+    android_caps = load_capabilities["android"]
+    assert android_caps["platformName"] == "Android"
+    assert "deviceName" in android_caps
+
+
+def test_ios_capabilities(load_capabilities):
+    ios_caps = load_capabilities["ios"]
+    assert ios_caps["automationName"] == "XCUITest"
+
 # relatórios
 
 # @pytest.hookimpl(tryfirst=True)

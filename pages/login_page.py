@@ -19,7 +19,6 @@ class LoginPage(BasePage):
     
     def click_login_button(self):
         self.click_element(AppiumBy.ANDROID_UIAUTOMATOR, self.login_page_login_button)
-        time.sleep(1)
 
     def get_username_error_text(self):
         return self.get_element_text(AppiumBy.ANDROID_UIAUTOMATOR, self.username_error)

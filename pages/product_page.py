@@ -28,14 +28,12 @@ class ProductPage(BasePage):
     def increase_and_return_difference(self, a):
         a = self.get_product_page_quantity()
         self.increase_quantity()
-        time.sleep(0.5)
         b = self.get_product_page_quantity()
         return b - a
     
     def decrease_and_return_difference(self, a):
         a = self.get_product_page_quantity()
         self.decrease_quantity()
-        time.sleep(0.5)
         b = self.get_product_page_quantity()
         return a - b
 
@@ -43,19 +41,15 @@ class ProductPage(BasePage):
         while self.get_product_page_quantity() != 0:
             if self.get_product_page_quantity() < 0:
                 self.increase_quantity()
-                time.sleep(0.5)
             elif self.get_product_page_quantity() > 0:
                 self.decrease_quantity()
-                time.sleep(0.5)
 
     def set_quantity_to_2(self):
         while self.get_product_page_quantity() != 2:
             if self.get_product_page_quantity() < 2:
                 self.increase_quantity()
-                time.sleep(0.5)
             elif self.get_product_page_quantity() > 2:
                 self.decrease_quantity()
-                time.sleep(0.5)
     
     def get_product_page_quantity(self):
         n = self.get_element_text(AppiumBy.ANDROID_UIAUTOMATOR, self.product_page_number_of_products_to_add)
@@ -73,6 +67,5 @@ class ProductPage(BasePage):
 
     def click_cart_icon(self):
         self.click_element(AppiumBy.ANDROID_UIAUTOMATOR, self.product_page_cart_icon)
-        time.sleep(1)
 
     

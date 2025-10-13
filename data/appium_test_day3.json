@@ -1,0 +1,65 @@
+
+{   
+    "shipment":
+    {
+        "full_name": "Mateuzinho Bagunceiro",
+        "address_line_1": "Rua dos Bagunceiros",
+        "address_line_2": "4637 bloco D apt. 133",
+        "state_region": "Dale",
+        "city": "Cidadezinha",
+        "country": "Country",
+        "zip_code": "29372091"
+    },
+
+    "card":
+    {
+        "card_full_name": "azinho",
+        "card_number": "9294636278620921",
+        "card_expiration_date": "1236",
+        "card_secutiry_code": "827"
+    },
+
+    "billing":
+    {
+        "full_name": "Rei do Tibia",
+        "address_line_1": "Avenida Lascou foi tudo",
+        "address_line_2": "sem número",
+        "state_region": "Conde da Péssima Vista",
+        "city": "Discórdia",
+        "country": "Afogados",
+        "zip_code": "123415"
+    },
+
+    "expected_titles":
+    {
+        "home_page": "Products",
+        "cart_page": "My Cart",
+        "login_page": "Login",
+        "checkout_page": "Checkout",
+        "checkout_page_subtitle": "Enter a shipping address",
+        "checkout_payment": "Checkout",
+        "checkout_payment_subtitle": "Enter a payment method",
+        "review_order": "Checkout", 
+        "review_order_subtitle": "Review your order"
+    },
+
+    "expected_field_errors":
+    {
+        "username_field": "Username is required",
+        "password_field": "Enter Password",
+        "full_name_field": "Please provide your full name.",
+        "adress_line1": "Please provide your address.",
+        "city": "Please provide your city.",
+        "country": "Please provide your",
+        "zip_code": "Please provide your zip",
+        "card_name": "Value looks invalid.",
+        "card_expiration_date": "Value looks invalid.",
+        "card_security_code": "Value looks invalid."
+    },
+
+    "Products": 
+    {
+        "name": "Sauce Labs Backpack (orange)",
+        "price": "$ 29.99"
+    }
+}
